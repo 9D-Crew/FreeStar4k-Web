@@ -4533,7 +4533,7 @@ async def auto_configure_location():
     if args:
         ip_data = await http_get_json(f"https://wx.lewolfyt.cc/?loc={args}")
         lat, lon = ip_data["current"]["info"]["geocode"][0], ip_data["current"]["info"]["geocode"][1]
-        wx_url_str = f"https://api.weather.com/v3/location/near?geocode={lat},{lon}&product=observation&format=json&apiKey=e1f10a1e78da46f5b10a1e78da96f525"
+        wx_url_str = f"https://api.weather.com/v3/location/near?geocode={lat},{lon}&product=observation&format=json&apiKey=71f92ea9dd2f4790b92ea9dd2f779061"
         wx_data = await http_get_json(wx_url_str)
         stations = wx_data["location"]["stationName"]
         loc = stations[0]
@@ -4552,7 +4552,7 @@ async def auto_configure_location():
     try:
         ip_data = await http_get_json("https://pro.ip-api.com/json/?key=AmUN9xAaQALVYu6")
         lat, lon = ip_data["lat"], ip_data["lon"]
-        wx_url_str = f"https://api.weather.com/v3/location/near?geocode={lat},{lon}&product=observation&format=json&apiKey=e1f10a1e78da46f5b10a1e78da96f525"
+        wx_url_str = f"https://api.weather.com/v3/location/near?geocode={lat},{lon}&product=observation&format=json&apiKey=71f92ea9dd2f4790b92ea9dd2f779061"
         wx_data = await http_get_json(wx_url_str)
         stations = wx_data["location"]["stationName"]
         loc = stations[0]
